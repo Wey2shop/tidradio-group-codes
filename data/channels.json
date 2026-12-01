@@ -249,12 +249,12 @@
     "notes": "",
     "addedBy": "Anonymous",
     "addedAt": "2026-11-10T10:29:35.192396+00:00",
-    "upvotes": 7,
+    "upvotes": 8,
     "upvotesToday": 1,
-    "upvotes7d": 4,
+    "upvotes7d": 3,
     "reports": 0,
-    "lastConfirmed": "2026-11-29T06:53:07.722692+00:00",
-    "lastUpdated": "2026-11-29T06:53:07.722717+00:00",
+    "lastConfirmed": "2026-12-01T05:45:44.418403+00:00",
+    "lastUpdated": "2026-12-01T05:45:44.418428+00:00",
     "actionLog": [
       {
         "h": "ba0e554ffbea2e36",
@@ -290,6 +290,11 @@
         "h": "ba0e554ffbea2e36",
         "a": "confirm",
         "d": "2026-11-29"
+      },
+      {
+        "h": "ba0e554ffbea2e36",
+        "a": "confirm",
+        "d": "2026-12-01"
       }
     ]
   },
